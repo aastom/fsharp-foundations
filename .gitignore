@@ -1,0 +1,6 @@
+# .NET build artifacts
+[Bb]in/
+[Oo]bj/
+
+# F# interactive session history
+.fsi_history
